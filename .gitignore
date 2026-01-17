@@ -9,7 +9,7 @@
 /vitals.txt
 # testing
 /coverage
-/.env
+.env
 
 
 # production
